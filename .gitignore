@@ -1,0 +1,22 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Runtime caches
+node_modules/
+__pycache__/
+*.pyc
+
+# Generated assets
+generated-cards/
+out/
+outputs/
+
+# Browser/session data must never be committed
+wechat-browser-profile/
+browser-profile/
+chrome-profile/
+cookies*
+*.sqlite
+*.log

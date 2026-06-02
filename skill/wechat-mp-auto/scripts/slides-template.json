@@ -1,0 +1,23 @@
+[
+  {
+    "name": "slide01_封面",
+    "size": "3:4",
+    "resolution": "2K",
+    "quality": "medium",
+    "prompt": "A vertical Chinese social media poster card in 3:4 portrait format. Style: luxury magazine cover, dark background with gold color scheme. TEXT on the card in Chinese — specify headline text here. Clean modern typography. No borders, full bleed design."
+  },
+  {
+    "name": "slide02_展开",
+    "size": "3:4",
+    "resolution": "2K",
+    "quality": "medium",
+    "prompt": "A vertical Chinese social media info-card in 3:4 portrait format. Style: modern financial/data aesthetic, dark navy background with gold accents. TEXT on the card in Chinese — specify key data/narrative here. No borders, full bleed."
+  },
+  {
+    "name": "slide03_洞察",
+    "size": "3:4",
+    "resolution": "2K",
+    "quality": "medium",
+    "prompt": "A vertical Chinese social media poster in 3:4 portrait format. Style: cinematic split composition, dramatic lighting. TEXT on the card in Chinese — specify the core insight here. Clean modern typography, centered. No borders, full bleed."
+  }
+]
